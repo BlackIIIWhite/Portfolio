@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  /* Relaxing Classic Future Palette */
+  --background: #0a0a0a;
+  --foreground: #ececec;
+
+  /* Additional tokens can be added here */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-playfair);
+  /* Adding serif */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Cursor Styles (Foundation) */
+* {
+  cursor: none;
+  /* We will add a custom cursor component later, for now just hide or keep default if annoying. Let's keep default until component is ready, but user asked for it. Reverting to default for dev safety until cursor component exists. */
+  cursor: auto;
+}
+
+/* Lenis Recommended Styles */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
