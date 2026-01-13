@@ -39,7 +39,7 @@ export default function Navbar() {
             <nav className="flex gap-6 md:gap-10 text-sm font-sans font-medium">
                 <Link href="/projects" className="hover:opacity-50 transition-opacity">Work</Link>
                 <Link href="/resume" className="hover:opacity-50 transition-opacity">Resume</Link>
-                <a href="mailto:agrahariamitindus45@gmail.com" className="hover:opacity-50 transition-opacity">Contact</a>
+                <a href="mailto:amit.agrahari.ai@gmail.com" className="hover:opacity-50 transition-opacity">Contact</a>
             </nav>
         </motion.header>
     );

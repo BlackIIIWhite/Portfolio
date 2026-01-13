@@ -34,8 +34,8 @@ export default function Footer() {
                     </div>
 
                     <div className="text-right">
-                        <a href="mailto:agrahariamitindus45@gmail.com" className="text-xl md:text-3xl hover:underline decoration-1 underline-offset-4">
-                            agrahariamitindus45@gmail.com
+                        <a href="mailto:amit.agrahari.ai@gmail.com" className="text-xl md:text-3xl hover:underline decoration-1 underline-offset-4">
+                            amit.agrahari.ai@gmail.com
                         </a>
                         <p className="mt-2 text-xs text-neutral-600">
                             &copy; 2026 Amit Agrahari. Built with Next.js, R3F & GSAP.
